@@ -2,9 +2,9 @@
 
 ## <center> ENTITIES OF THE GAME <center>
 
-♣ ###Player: The player is characterized by his name, number of wins, number of loses, high score and hand. He can change his hand of cards as many time as he wants until he is satisfied with the given hand of cards.
-♣ ###Card: Each card is characterized by its name, worth and suit (from where the colour can also be deduced).
-♣ ###Deck: the deck is the collection that contains all the 52 cards of the game. We can either pick a card inside the deck or a hand (set of 5 cards).
+<h3>Player</h3>: The player is characterized by his name, number of wins, number of loses, high score and hand. He can change his hand of cards as many time as he wants until he is satisfied with the given hand of cards.<br/>
+<h3>Card</h3>: Each card is characterized by its name, worth and suit (from where the colour can also be deduced).<br/>
+<h3>Deck</h3>: the deck is the collection that contains all the 52 cards of the game. We can either pick a card inside the deck or a hand (set of 5 cards).<br/>
 
 ## HOW THE GAME WORKS
 This is how the game works (logically):
